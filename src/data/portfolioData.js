@@ -1,3 +1,4 @@
+
 export const portfolioData = {
   personal: {
     name: "Ansh Vajpai",
@@ -14,21 +15,58 @@ export const portfolioData = {
   about: {
     description: `I am a passionate MERN Stack Developer with a strong interest in building modern, responsive, and scalable web applications.
 
-I enjoy developing full-stack applications using React, Node.js, Express.js, and MongoDB while continuously improving my problem-solving skills through Java and Data Structures & Algorithms.
+I enjoy developing full-stack applications using React.js, Node.js, Express.js, and MongoDB while continuously improving my problem-solving skills through Java and Data Structures & Algorithms.
 
-Currently, I am focused on building production-ready projects, writing clean and maintainable code, and preparing myself for software engineering opportunities.`,
+Alongside full-stack development, I am expanding my knowledge of SQL, MySQL, Python, and DevOps technologies such as Docker, GitHub Actions, CI/CD, and AWS EC2. I also explore AI workflows and AI-assisted development to improve productivity and development practices.
+
+Currently, I am focused on building practical projects, strengthening my technical skills, and preparing myself for software engineering opportunities.`,
   },
 
   skills: {
-    frontend: ["HTML", "CSS", "JavaScript", "React", "Redux", "Tailwind CSS"],
+    frontend: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Redux",
+      "Tailwind CSS",
+    ],
 
-    backend: ["Node.js", "Express.js", "MongoDB", "REST API"],
+    backend: [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "REST APIs",
+    ],
 
-    languages: ["Java", "JavaScript"],
+    languages: [
+      "Java",
+      "JavaScript",
+      "Python",
+    ],
 
-    tools: [
+    database: [
+      "MongoDB",
+      "SQL",
+      "MySQL",
+    ],
+
+    devops: [
       "Git",
       "GitHub",
+      "GitHub Actions",
+      "CI/CD",
+      "Docker",
+      "AWS EC2",
+    ],
+
+    ai: [
+      "AI Workflows",
+      "AI-Assisted Development",
+    ],
+
+    tools: [
       "VS Code",
       "Postman",
       "Vercel",
@@ -36,13 +74,20 @@ Currently, I am focused on building production-ready projects, writing clean and
       "Render",
     ],
   },
+
   projects: [
     {
       id: 1,
       title: "QuickChat Application",
       description:
         "A responsive real-time chat application featuring user signup and login, one-to-one messaging, and online/offline status. Built to provide a smooth messaging experience across desktop and mobile devices.",
-      tech: ["React", "Node.js", "Express.js", "MongoDB", "Socket.IO"],
+      tech: [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Socket.IO",
+      ],
       github: "https://github.com/vajpaiansh008-beep/ChatApp",
       live: "https://quickchat-anshvajapia.netlify.app",
       image: "https://placehold.co/600x400/1A1A24/8B5CF6?text=QuickChat",
@@ -68,6 +113,7 @@ Currently, I am focused on building production-ready projects, writing clean and
       image: "https://placehold.co/600x400/1A1A24/8B5CF6?text=CINEBOOK",
     },
   ],
+
   dsa: {
     language: "Java",
 
@@ -87,6 +133,7 @@ Currently, I am focused on building production-ready projects, writing clean and
 
     leetcode: "https://leetcode.com/u/Ansh_Vajpai/",
   },
+
   timeline: [
     {
       id: 1,
@@ -103,7 +150,7 @@ Currently, I am focused on building production-ready projects, writing clean and
       title: "MERN Stack Developer",
       subtitle: "Full Stack Development",
       description:
-        "Building responsive full stack web applications using React, Node.js, Express.js and MongoDB while improving Java & DSA skills.",
+        "Building full-stack applications using React, Node.js, Express.js, and MongoDB while expanding my knowledge of SQL, Python, DevOps, cloud technologies, and AI workflows.",
     },
 
     {
@@ -122,76 +169,3 @@ Currently, I am focused on building production-ready projects, writing clean and
     location: "Gwalior, Madhya Pradesh, India",
   },
 };
-
-techStack: [
-  {
-    name: "HTML",
-    icon: "html",
-    level: 95,
-  },
-  {
-    name: "CSS",
-    icon: "css",
-    level: 90,
-  },
-  {
-    name: "JavaScript",
-    icon: "javascript",
-    level: 88,
-  },
-  {
-    name: "React",
-    icon: "react",
-    level: 85,
-  },
-  {
-    name: "Redux",
-    icon: "redux",
-    level: 75,
-  },
-  {
-    name: "Tailwind",
-    icon: "tailwind",
-    level: 90,
-  },
-  {
-    name: "Node.js",
-    icon: "node",
-    level: 80,
-  },
-  {
-    name: "Express",
-    icon: "express",
-    level: 80,
-  },
-  {
-    name: "Authentication",
-    icon: "authentication",
-    level: 90,
-  },
-  {
-    name: "MongoDB",
-    icon: "mongodb",
-    level: 78,
-  },
-  {
-    name: "Java",
-    icon: "java",
-    level: 85,
-  },
-  {
-    name: "Git",
-    icon: "git",
-    level: 80,
-  },
-  {
-    name: "GitHub",
-    icon: "github",
-    level: 85,
-  },
-  {
-    name: "Postman",
-    icon: "postman",
-    level: 80,
-  },
-];
